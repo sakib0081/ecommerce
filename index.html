@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        font-family: "Poppins", sans-serif;
+       
+        font-style: normal;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="bg-[#EDF2EE] py-[6px] text-gray-600 text-sm">
+        <div class="flex justify-between items-center w-8/12 mx-auto">
+          <div class="flex items-center">
+            <img
+              class="w-5"
+              src="https://icons.veryicon.com/png/o/miscellaneous/commonly-used-icon-1/location-113.png"
+              alt=""
+            />
+            <p>Store Location: Lincoln- 344, Illinois, Chicago, USA</p>
+          </div>
+          <div class="flex gap-4">
+            <p>Eng</p>
+            <p>USD</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-b border-gray-300">
+        <div class="flex justify-between items-center w-8/12 mx-auto py-2">
+          <img src="/image/Logo (5).png" alt="" />
+          <div>
+            <ul class="flex gap-12 text-gray-700">
+              <li class="hover:text-green-600 cursor-pointer ">Home</li>
+              <li class="hover:text-green-600 cursor-pointer ">Product</li>
+              <li class="hover:text-green-600 cursor-pointer ">About</li>
+              <li class="hover:text-green-600 cursor-pointer ">Contact</li>
+              <li class="hover:text-green-600 cursor-pointer ">Offer</li>
+            </ul>
+          </div>
+          <div class="flex items-center gap-3">
+            <img class="w-6" src="/image/Bag.png" alt="" />
+            <img class="w-5" src="/image/Group.png" alt="" />
+            <img class="w-6" src="/image/Heart.png" alt="" />
+            <img class="w-6" src="/image/Search (1).png" alt="" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+
+    <main>
+        <section>
+            <div class="bg-cover" style="background-image: url(image/BG.png);">
+                <div class="flex justify-between items-center w-8/12 mx-auto pt-30 pb-38 ">
+                    <div>
+                        <img class="w-[1200px]" src="/image/hero img.png" alt="">
+                    </div>
+                    <div>
+                        <p class="text-green-500  text-xl">Welcome To Our Grosery</p>
+                        <h1 class="text-7xl font-semibold text-gray-800 mb-8">Fresh & Healthy Organic Food</h1>
+                        <h3 class="text-3xl font-[500] text-gray-700">Sale up to <span class="text-orange-400">30% OFF</span></h3>
+                        <p class="text-gray-500">Free shipping on all your order. we deliver, you enjoy</p>
+
+                       <a href="">
+                         <div class="flex mt-3 items-center gap-2 shadow-md  shadow-gray-400 hover:bg-green-100 border duration-700 border-gray-300  bg-green-400 w-44 justify-center py-2 rounded-full">
+                            <img src="/image/Bag.png" alt="">
+                            <p class="mt-1">Shop Now</p>
+                        </div>
+                       </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="h-screen">
+
+        </div>
+    </main>
+  </body>
+</html>
